@@ -1,0 +1,13 @@
+---
+title: "Untitled"
+format: html
+editor: visual
+---
+
+## $$
+ERA=\frac{ER}{IP}(9)
+$$
+
+$$
+ER=IP(ERA)/9
+$$
